@@ -1,1 +1,68 @@
+# Protocolo de Investigación
+## Portada
+>Diseño otorgado por el docente
+## Titulo
+>Bitácora digital 
+## Índice
+> * Introducción
+> * Identificación y delimitación del problema
+> * Justificación del estudio
+> * Objetivos
+> * Antecedentes
+> * Metodología
+> * Recursos materiales y humanos
+> * Alcances o Metas
+> * Cronograma
+> * Citas y Referencias Bibliográficas
+## Introducción
+> El siguiente informe describe la base de información ofrecida por la empresa *Súper Promociones de Acayucan de S.A. de C.V.*, la cual ha logrado un crecimiento contando con varias sucursales en el sur de Veracruz.
+El tener una bitácora no sólo da cuenta del trayecto para llegar a una meta; también da cuenta de los desvió, los cortes, de las fluctuaciones de un proyecto. Es por eso que se requiere automatizar para sustituir el papel y así los departamentos correspondientes tengan una manera más fácil y dinámico de realizar los procesos que se requieran. 
+Este trabajo consiste en una investigación de campo, donde se realizarán entrevistas al personal y diferentes proveedores, realizando comparaciones de la bitácora tradicional (libreta) con la bitácora a crear (web).
+## Identificación y delimitación del problema
+>Dentro de la empresa ya citada, los problemas más concurrentes existentes son la traspapelación de las facturas o créditos otorgadas por los proveedores, también la mala numeración ascendente de folio dentro del registro.
+## Justificación del estudio
+>La presente investigación se enfocará en eliminar el uso de una libreta para llevar el control de los proveedores a los cuales se les realiza un consumo de mercancía para que los departamentos involucrados no tengan algún problema por la numeración errónea que pueda existir, entonces se pretende involucrar la tecnología para un mejor control de la información.
+## Objetivos
+##### Objetivo especifico 
+> * Facilitar el registro de los productos de E/S en la empresa
+> * optimizar las búsquedas en los registros de la bitácora web
+> * Crear una aplicación web para el manejo de la bitácora en la empresa
+##### Objetivo general
+>Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de proveedores. 
+## Antecedentes
+##### **La bitácora o diario de campo**
+> Es uno de los instrumentos utilizados dentro de la etnografía para el registro de datos
+es el diario de campo o la bitácora, aunque cabe hacer la aclaración que se utiliza más el término diario de campo en el 
+ámbito educativo, y bitácora en el área social. Haciendo un poco de historia en lo
+que se refiere al surgimiento de la bitácora como instrumento de registro, existen
+muy pocas referencias escritas que expliquen el origen del concepto de bitácora,
+sin embargo, se reconoce su origen entre la actividad náutica como un pequeño
+espacio que tenían los buques en el puente, en donde se encontraba el timón, la
+aguja de marea, el libro de anotación de las rutas y demás elementos del gobierno
+de la nave.
+Posteriormente el concepto de *bitácora se ajustó solo a la libreta de registro
+cronológico de sucesos* que el piloto, en sus respectivas guardias, anotaba con
+claves y datos respecto del estado de la atmósfera, observaciones astronómicas,
+los vientos, la dirección y velocidad del buque, el estado de la maquinaria y
+equipo, así como las distancias navegadas, entre otros aspectos que se
+consideraban importantes.
+Con el tiempo, la utilidad de la bitácora se fue retomando por las diversas
+profesiones y actividades laborales. En la construcción se le conoce como la
+bitácora de obra. *Otros lo denominan libreta de registro*, en educación se re definió
+como libro o libreta de campo, e incluso en la red internet, actualmente se le
+conoce como weblog para referirse al sitio donde periódicamente se recopilan y
+actualizan cronológicamente textos o artículos de uno o varios autores donde el
+mas reciente aparece primero, de tal forma que ahora se pueden encontrar weblog
+de tipo personal, periodístico, empresarial y tecnológico entre otros.
+Actualmente, la bitácora, con sus diferentes denominaciones y significados, es un
+elemento de gran utilidad en prácticamente todos los campos laborales y es
+considerada como la más fiel versión escrita que conforma la verdadera historia en
+cualquier organización social.
+## Metodología
+
+## Recursos materiales y humanos
+## Alcances o Metas
+## Cronograma
+## Citas y Referencias Bibliográficas
+
 
